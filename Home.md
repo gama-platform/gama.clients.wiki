@@ -128,6 +128,8 @@ npm run dev
 
 Vite will provide a local development URL (typically `http://localhost:5173/`) where the application can be accessed.
 
+After this, you should have the GAMA client library up and running. Take those test files in the TypeScript Library as references on how to use it properly in your project.
+
 ---
 
 ## D/ Notes
