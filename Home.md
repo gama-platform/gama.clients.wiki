@@ -11,19 +11,15 @@ The repository currently contains two main client implementations:
 
 Located in the `python/` folder. Used for Python-based applications.
 
+The 'tests' folder inside is intended for library development, and **usage examples / reference implementations**. These can be useful for understanding expected client behavior and API usage.
+
 ---
 
 ### 2. TypeScript Client
 
 Located in the `typescript/` folder. Used for web-related integrations, and JavaScript projects.
 
----
-
-### 3. Test files/folders
-
-Other files/folders having 'test' in their name are intended for library development, and **usage examples / reference implementations**
-
-These can be useful for understanding expected client behavior and API usage.
+The 'tests' folder inside is intended for library development, and **usage examples / reference implementations**. These can be useful for understanding expected client behavior and API usage.
 
 ---
 
